@@ -2,8 +2,8 @@ import os
 
 LINE = (
     "Toast the dry noodle cake in a ripping-hot pan for 30 seconds before "
-    "the water goes in, so every strand stays springy, drinks up the "
-    "broth, and finishes with a smoky, wok-kissed bite."
+    "the water goes in, so the strands stay springy, drink up the "
+    "broth, and finish with a smoky, wok-kissed bite."
 )
 
 
